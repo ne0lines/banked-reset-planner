@@ -9,7 +9,14 @@ struct PlannerPopoverView: View {
             if let plan = model.plan { RollingCalendarView(model: model, plan: plan) } else { ContentUnavailableView("Ingen plan ännu", systemImage: "calendar", description: Text(model.errorMessage ?? "Hämtar data från CodexBar")) }
         }
         .frame(minWidth: 760, minHeight: 620)
-        .task { await model.refresh() }
+        .task {
+            await model.refresh()
+            while !Task.isCancelled {
+                try? await Task.sleep(for: .seconds(300))
+                guard !Task.isCancelled else { return }
+                await model.refresh()
+            }
+        }
         .sheet(item: $model.selectedAllocation) { PlanInspectorView(model: model, allocation: $0) }
     }
 }
