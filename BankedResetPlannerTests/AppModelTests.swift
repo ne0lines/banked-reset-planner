@@ -1,0 +1,21 @@
+import XCTest
+@testable import BankedResetPlanner
+
+final class AppModelTests: XCTestCase {
+    @MainActor func testPreviewHasSevenHistoryDaysAndParallelToday() {
+        let now = Date(timeIntervalSince1970: 1_785_312_000), calendar = Calendar.current
+        let ids = [AccountID(providerAccountID: "a"), AccountID(providerAccountID: "b")]
+        let plan = ResetPlan(generatedAt: now, horizonEnd: LocalDay(date: now, calendar: calendar).adding(days: 27, calendar: calendar), history: [], allocations: ids.map { DayAllocation(day: LocalDay(date: now, calendar: calendar), accountID: $0, plannedPercent: 25, availablePercent: 100) }, events: [], warnings: [])
+        let model = AppModel.preview(plan: plan, accounts: [], now: now, calendar: calendar)
+        XCTAssertEqual(model.historyDays.count, 7)
+        XCTAssertEqual(model.allocations(on: LocalDay(date: now, calendar: calendar)).count, 2)
+    }
+
+    @MainActor func testCustomNameReplacesSourceLabel() {
+        let now = Date(), id = AccountID(providerAccountID: "a")
+        let account = AccountSnapshot(id: id, sourceLabel: "Original", email: "a@example.test", usedPercent: 0, ordinaryResetsAt: now, windowMinutes: 10080, resetCredits: [], updatedAt: now, confidence: .exact)
+        let model = AppModel(plan: nil, accounts: [account], now: now)
+        model.rename(id, to: "Jobb")
+        XCTAssertEqual(model.displayName(for: id), "Jobb")
+    }
+}
