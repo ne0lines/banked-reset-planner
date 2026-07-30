@@ -14,6 +14,7 @@
 		2ECACA1D6D941255A49C836D /* CodexBarDTOs.swift in Sources */ = {isa = PBXBuildFile; fileRef = D90EBB260507AEC46A3B0D5C /* CodexBarDTOs.swift */; };
 		4C835BC0989EB94A6052FB2A /* CodexBarDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12116D2B091454606CAC4315 /* CodexBarDataSource.swift */; };
 		4F30AAD1C40A3B41FEDC309E /* UsageHistoryAnalyzerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BFB7660DFD9A6C5DDD99CD0 /* UsageHistoryAnalyzerTests.swift */; };
+		5EFDAA829DA8E3B5136C5340 /* LiveCodexBarTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ABBC1417BD72450934E072B /* LiveCodexBarTests.swift */; };
 		64D355C2C5E329802AD20F89 /* AppModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FF0C6943366669F3B227170 /* AppModelTests.swift */; };
 		6549DF1A2934792183E42D31 /* AppSmokeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2769FF6E8058807637C57C /* AppSmokeTests.swift */; };
 		698734B5382E093A4A7CFBBE /* NotificationCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0C547B2261262F5CD7F75E3 /* NotificationCoordinator.swift */; };
@@ -70,6 +71,7 @@
 		767897416F8B8DA44FA5BED8 /* NotificationCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationCoordinatorTests.swift; sourceTree = "<group>"; };
 		7917F5FD5B782F28DF406173 /* UsageHistoryReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageHistoryReader.swift; sourceTree = "<group>"; };
 		7FA7488B3746C1D9B260621B /* BankedResetPlannerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BankedResetPlannerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8ABBC1417BD72450934E072B /* LiveCodexBarTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveCodexBarTests.swift; sourceTree = "<group>"; };
 		90B98FAAE2603CE4941320B7 /* PlanningEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanningEngine.swift; sourceTree = "<group>"; };
 		C8ED36ABE4C0E8FD1A2B09F8 /* AppLaunchUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLaunchUITests.swift; sourceTree = "<group>"; };
 		D0C547B2261262F5CD7F75E3 /* NotificationCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationCoordinator.swift; sourceTree = "<group>"; };
@@ -142,6 +144,7 @@
 				0A2769FF6E8058807637C57C /* AppSmokeTests.swift */,
 				5D6DF96535D1B5B8AFE6C415 /* CodexBarDataSourceTests.swift */,
 				178F6CAECE91D89F4A386A15 /* DomainModelsTests.swift */,
+				8ABBC1417BD72450934E072B /* LiveCodexBarTests.swift */,
 				767897416F8B8DA44FA5BED8 /* NotificationCoordinatorTests.swift */,
 				D635588EB1BA62F5D6EA8E6C /* PlannerStoreTests.swift */,
 				64929244BC1AEBA4F211E9C8 /* PlanningEngineTests.swift */,
@@ -324,6 +327,7 @@
 				6549DF1A2934792183E42D31 /* AppSmokeTests.swift in Sources */,
 				F53626A7D879450D3B4571CA /* CodexBarDataSourceTests.swift in Sources */,
 				D5AC67815C47EBDA096B2E17 /* DomainModelsTests.swift in Sources */,
+				5EFDAA829DA8E3B5136C5340 /* LiveCodexBarTests.swift in Sources */,
 				F52F837D97DD7FDE5B57416F /* NotificationCoordinatorTests.swift in Sources */,
 				11B4A7608CCF0E9222107FBB /* PlannerStoreTests.swift in Sources */,
 				987DC33F8FA0A2C2763CA1BC /* PlanningEngineTests.swift in Sources */,
