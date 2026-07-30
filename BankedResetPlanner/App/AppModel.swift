@@ -20,6 +20,7 @@ final class AppModel {
     static func live() -> AppModel { AppModel(plan: nil, accounts: []) }
     var historyDays: [LocalDay] { (1...7).reversed().map { LocalDay(date: now, calendar: calendar).adding(days: -$0, calendar: calendar) } }
     func allocations(on day: LocalDay) -> [DayAllocation] { plan?.allocations.filter { $0.day == day }.sorted { $0.accountID < $1.accountID } ?? [] }
+    func events(on day: LocalDay) -> [PlanEvent] { plan?.events.filter { $0.day == day }.sorted { $0.instant < $1.instant } ?? [] }
     func displayName(for id: AccountID) -> String { aliases[id] ?? accounts.first(where: { $0.id == id })?.sourceLabel ?? id.rawValue }
     func rename(_ id: AccountID, to name: String) {
         let value = name.trimmingCharacters(in: .whitespacesAndNewlines)

@@ -25,4 +25,11 @@ final class AppModelTests: XCTestCase {
         model.saveOverride(value)
         XCTAssertEqual(model.overrides, [value])
     }
+
+    @MainActor func testEventsAreAvailableByCalendarDay() {
+        let now = Date(), day = LocalDay(date: now, calendar: .current), id = AccountID(providerAccountID: "a")
+        let event = PlanEvent(id: "reset", day: day, instant: now, accountID: id, kind: .ordinaryReset, creditID: nil)
+        let plan = ResetPlan(generatedAt: now, horizonEnd: day, history: [], allocations: [], events: [event], warnings: [])
+        XCTAssertEqual(AppModel(plan: plan, accounts: [], now: now).events(on: day), [event])
+    }
 }
