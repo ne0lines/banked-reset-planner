@@ -10,6 +10,8 @@
 		0CBDE8BE0B41921FA3DD02CA /* BankedResetPlannerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C2D5D87D55932AD25ABD28B /* BankedResetPlannerApp.swift */; };
 		140715FE246326D816293D01 /* AppLaunchUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8ED36ABE4C0E8FD1A2B09F8 /* AppLaunchUITests.swift */; };
 		6549DF1A2934792183E42D31 /* AppSmokeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2769FF6E8058807637C57C /* AppSmokeTests.swift */; };
+		D5AC67815C47EBDA096B2E17 /* DomainModelsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 178F6CAECE91D89F4A386A15 /* DomainModelsTests.swift */; };
+		ECE02AD4F2BDACACDF2ADAFA /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CE0B850CC3C6E0A6BF6DF54 /* Models.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -31,6 +33,8 @@
 
 /* Begin PBXFileReference section */
 		0A2769FF6E8058807637C57C /* AppSmokeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSmokeTests.swift; sourceTree = "<group>"; };
+		0CE0B850CC3C6E0A6BF6DF54 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		178F6CAECE91D89F4A386A15 /* DomainModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainModelsTests.swift; sourceTree = "<group>"; };
 		24A4E6DE7DCF25F962E40E2D /* BankedResetPlanner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BankedResetPlanner.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		3C2D5D87D55932AD25ABD28B /* BankedResetPlannerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BankedResetPlannerApp.swift; sourceTree = "<group>"; };
 		7FA7488B3746C1D9B260621B /* BankedResetPlannerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BankedResetPlannerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -53,14 +57,24 @@
 			isa = PBXGroup;
 			children = (
 				7D39D88E8E285263E8A96D18 /* App */,
+				2BEE9C12BAE35F833ABC7E8E /* Domain */,
 			);
 			path = BankedResetPlanner;
+			sourceTree = "<group>";
+		};
+		2BEE9C12BAE35F833ABC7E8E /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				0CE0B850CC3C6E0A6BF6DF54 /* Models.swift */,
+			);
+			path = Domain;
 			sourceTree = "<group>";
 		};
 		66478ECF80FCABDD0B653E49 /* BankedResetPlannerTests */ = {
 			isa = PBXGroup;
 			children = (
 				0A2769FF6E8058807637C57C /* AppSmokeTests.swift */,
+				178F6CAECE91D89F4A386A15 /* DomainModelsTests.swift */,
 			);
 			path = BankedResetPlannerTests;
 			sourceTree = "<group>";
@@ -196,6 +210,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				0CBDE8BE0B41921FA3DD02CA /* BankedResetPlannerApp.swift in Sources */,
+				ECE02AD4F2BDACACDF2ADAFA /* Models.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -204,6 +219,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				6549DF1A2934792183E42D31 /* AppSmokeTests.swift in Sources */,
+				D5AC67815C47EBDA096B2E17 /* DomainModelsTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
