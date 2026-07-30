@@ -10,5 +10,6 @@ struct PlannerPopoverView: View {
         }
         .frame(minWidth: 760, minHeight: 620)
         .task { await model.refresh() }
+        .sheet(item: $model.selectedAllocation) { PlanInspectorView(model: model, allocation: $0) }
     }
 }

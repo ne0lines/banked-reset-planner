@@ -19,6 +19,7 @@
 		698734B5382E093A4A7CFBBE /* NotificationCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0C547B2261262F5CD7F75E3 /* NotificationCoordinator.swift */; };
 		81C38815198992F41E9871DC /* PlannerPopoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55D2C994E984289B433157B7 /* PlannerPopoverView.swift */; };
 		836DDB8D1C8CFD0181991D3C /* UsageHistoryAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C015B26EEB1B91EA957D1DF /* UsageHistoryAnalyzer.swift */; };
+		92F92C1095ACC9601AD484D7 /* PlanInspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B4615A20460DB3E323998C7 /* PlanInspectorView.swift */; };
 		987DC33F8FA0A2C2763CA1BC /* PlanningEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64929244BC1AEBA4F211E9C8 /* PlanningEngineTests.swift */; };
 		AC24248C9669AADBFC325207 /* PlanningEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B98FAAE2603CE4941320B7 /* PlanningEngine.swift */; };
 		B023CA13339DCBF68CF6B10B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5ABCD4A1B9FA53A6D38CFF1 /* SettingsView.swift */; };
@@ -57,6 +58,7 @@
 		12116D2B091454606CAC4315 /* CodexBarDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodexBarDataSource.swift; sourceTree = "<group>"; };
 		178F6CAECE91D89F4A386A15 /* DomainModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainModelsTests.swift; sourceTree = "<group>"; };
 		24A4E6DE7DCF25F962E40E2D /* BankedResetPlanner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BankedResetPlanner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B4615A20460DB3E323998C7 /* PlanInspectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanInspectorView.swift; sourceTree = "<group>"; };
 		3C015B26EEB1B91EA957D1DF /* UsageHistoryAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageHistoryAnalyzer.swift; sourceTree = "<group>"; };
 		3C2D5D87D55932AD25ABD28B /* BankedResetPlannerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BankedResetPlannerApp.swift; sourceTree = "<group>"; };
 		4783026027DA349648374E67 /* RollingCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RollingCalendarView.swift; sourceTree = "<group>"; };
@@ -113,6 +115,7 @@
 		4B82591787E7C0545857FFF3 /* UI */ = {
 			isa = PBXGroup;
 			children = (
+				3B4615A20460DB3E323998C7 /* PlanInspectorView.swift */,
 				55D2C994E984289B433157B7 /* PlannerPopoverView.swift */,
 				4783026027DA349648374E67 /* RollingCalendarView.swift */,
 				F5ABCD4A1B9FA53A6D38CFF1 /* SettingsView.swift */,
@@ -301,6 +304,7 @@
 				4C835BC0989EB94A6052FB2A /* CodexBarDataSource.swift in Sources */,
 				ECE02AD4F2BDACACDF2ADAFA /* Models.swift in Sources */,
 				698734B5382E093A4A7CFBBE /* NotificationCoordinator.swift in Sources */,
+				92F92C1095ACC9601AD484D7 /* PlanInspectorView.swift in Sources */,
 				81C38815198992F41E9871DC /* PlannerPopoverView.swift in Sources */,
 				2DF03CE0B9586FF85C359AFC /* PlannerStore.swift in Sources */,
 				AC24248C9669AADBFC325207 /* PlanningEngine.swift in Sources */,

@@ -6,6 +6,9 @@ final class AppModel {
     var accounts: [AccountSnapshot]
     var plan: ResetPlan?
     var aliases: [AccountID: String] = [:]
+    var overrides: [PlanOverride] = []
+    var selectedAllocation: DayAllocation?
+    private var forecast = DemandForecast(dailyPercent: 0, confidence: .low)
     var isRefreshing = false
     var isStale = false
     var errorMessage: String?
@@ -23,6 +26,12 @@ final class AppModel {
         if value.isEmpty { aliases.removeValue(forKey: id); UserDefaults.standard.removeObject(forKey: "alias.\(id.rawValue)") }
         else { aliases[id] = value; UserDefaults.standard.set(value, forKey: "alias.\(id.rawValue)") }
     }
+    func saveOverride(_ value: PlanOverride) {
+        overrides.removeAll { $0.id == value.id || ($0.accountID == value.accountID && $0.startDay == value.startDay) }
+        overrides.append(value)
+        if let data = try? JSONEncoder.codex.encode(overrides) { UserDefaults.standard.set(data, forKey: "plan.overrides") }
+        if let current = plan { plan = PlanningEngine().makePlan(accounts: accounts, history: current.history, forecast: forecast, overrides: overrides, now: .now, calendar: calendar) }
+    }
     var menuBarTitle: String { plan?.warnings.contains(where: { $0.kind == .unavoidableExpiry }) == true ? "Reset!" : "Resets" }
     var menuBarSymbol: String { isStale ? "exclamationmark.triangle" : "calendar.badge.clock" }
     func refresh() async {
@@ -30,9 +39,11 @@ final class AppModel {
         do {
             let loaded = try await Task.detached { try CodexBarLiveLoader().load() }.value
             let analysis = UsageHistoryAnalyzer().analyze(samples: loaded.1, now: .now, calendar: calendar)
+            forecast = analysis.forecast
             accounts = loaded.0
             for account in loaded.0 { if let alias = UserDefaults.standard.string(forKey: "alias.\(account.id.rawValue)") { aliases[account.id] = alias } }
-            let newPlan = PlanningEngine().makePlan(accounts: loaded.0, history: analysis.observations, forecast: analysis.forecast, overrides: [], now: .now, calendar: calendar)
+            if let data = UserDefaults.standard.data(forKey: "plan.overrides"), let saved = try? JSONDecoder.codex.decode([PlanOverride].self, from: data) { overrides = saved }
+            let newPlan = PlanningEngine().makePlan(accounts: loaded.0, history: analysis.observations, forecast: analysis.forecast, overrides: overrides, now: .now, calendar: calendar)
             plan = newPlan
             await NotificationCoordinator().sync(events: newPlan.events, aliases: aliases)
             isStale = false; errorMessage = nil

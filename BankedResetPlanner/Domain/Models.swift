@@ -54,7 +54,10 @@ struct UsageSample: Codable, Hashable, Sendable {
 }
 struct DailyObservation: Codable, Hashable, Sendable { let day: LocalDay; let accountID: AccountID; let consumedPercent: Double }
 struct DemandForecast: Codable, Hashable, Sendable { let dailyPercent: Double; let confidence: ForecastConfidence }
-struct DayAllocation: Codable, Hashable, Sendable { let day: LocalDay; let accountID: AccountID; let plannedPercent: Double; let availablePercent: Double }
+struct DayAllocation: Codable, Hashable, Identifiable, Sendable {
+    var id: String { "\(accountID.rawValue):\(day.year)-\(day.month)-\(day.day)" }
+    let day: LocalDay; let accountID: AccountID; let plannedPercent: Double; let availablePercent: Double
+}
 struct PlanEvent: Codable, Hashable, Identifiable, Sendable { let id: String; let day: LocalDay; let instant: Date; let accountID: AccountID; let kind: PlanEventKind; let creditID: String? }
 struct PlanWarning: Codable, Hashable, Identifiable, Sendable { let id: String; let day: LocalDay; let accountID: AccountID?; let kind: PlanWarningKind; let message: String }
 struct PlanOverride: Codable, Hashable, Identifiable, Sendable { let id: UUID; let accountID: AccountID; let startDay: LocalDay; let endDay: LocalDay; let dailyPercent: Double; let isLocked: Bool }

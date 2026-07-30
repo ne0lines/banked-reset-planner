@@ -18,4 +18,11 @@ final class AppModelTests: XCTestCase {
         model.rename(id, to: "Jobb")
         XCTAssertEqual(model.displayName(for: id), "Jobb")
     }
+
+    @MainActor func testSaveOverrideStoresLockedPeriod() {
+        let model = AppModel(plan: nil, accounts: [])
+        let value = PlanOverride(id: UUID(), accountID: .init(providerAccountID: "a"), startDay: .init(year: 2026, month: 8, day: 1), endDay: .init(year: 2026, month: 8, day: 2), dailyPercent: 25, isLocked: true)
+        model.saveOverride(value)
+        XCTAssertEqual(model.overrides, [value])
+    }
 }
