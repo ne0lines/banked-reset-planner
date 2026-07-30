@@ -1,0 +1,489 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0CBDE8BE0B41921FA3DD02CA /* BankedResetPlannerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C2D5D87D55932AD25ABD28B /* BankedResetPlannerApp.swift */; };
+		140715FE246326D816293D01 /* AppLaunchUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8ED36ABE4C0E8FD1A2B09F8 /* AppLaunchUITests.swift */; };
+		6549DF1A2934792183E42D31 /* AppSmokeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2769FF6E8058807637C57C /* AppSmokeTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1946EEAB532C7D638BAD1E79 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 370DCFE220914E3EAA42ECFC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7A61BA2408E196A5C1774914;
+			remoteInfo = BankedResetPlanner;
+		};
+		94B860AFF09F64FE8536526A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 370DCFE220914E3EAA42ECFC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7A61BA2408E196A5C1774914;
+			remoteInfo = BankedResetPlanner;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0A2769FF6E8058807637C57C /* AppSmokeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSmokeTests.swift; sourceTree = "<group>"; };
+		24A4E6DE7DCF25F962E40E2D /* BankedResetPlanner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BankedResetPlanner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3C2D5D87D55932AD25ABD28B /* BankedResetPlannerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BankedResetPlannerApp.swift; sourceTree = "<group>"; };
+		7FA7488B3746C1D9B260621B /* BankedResetPlannerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BankedResetPlannerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C8ED36ABE4C0E8FD1A2B09F8 /* AppLaunchUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLaunchUITests.swift; sourceTree = "<group>"; };
+		ED6A3919B97ACAE3DAC928B7 /* BankedResetPlannerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BankedResetPlannerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		18BE85A83482CD36C164ABE5 = {
+			isa = PBXGroup;
+			children = (
+				2397680122CD7A6973F8582E /* BankedResetPlanner */,
+				66478ECF80FCABDD0B653E49 /* BankedResetPlannerTests */,
+				DC669109321BE2FBCF48C5F5 /* BankedResetPlannerUITests */,
+				E6D7BF0B3E417D65B2416D6A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2397680122CD7A6973F8582E /* BankedResetPlanner */ = {
+			isa = PBXGroup;
+			children = (
+				7D39D88E8E285263E8A96D18 /* App */,
+			);
+			path = BankedResetPlanner;
+			sourceTree = "<group>";
+		};
+		66478ECF80FCABDD0B653E49 /* BankedResetPlannerTests */ = {
+			isa = PBXGroup;
+			children = (
+				0A2769FF6E8058807637C57C /* AppSmokeTests.swift */,
+			);
+			path = BankedResetPlannerTests;
+			sourceTree = "<group>";
+		};
+		7D39D88E8E285263E8A96D18 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3C2D5D87D55932AD25ABD28B /* BankedResetPlannerApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		DC669109321BE2FBCF48C5F5 /* BankedResetPlannerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				C8ED36ABE4C0E8FD1A2B09F8 /* AppLaunchUITests.swift */,
+			);
+			path = BankedResetPlannerUITests;
+			sourceTree = "<group>";
+		};
+		E6D7BF0B3E417D65B2416D6A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				24A4E6DE7DCF25F962E40E2D /* BankedResetPlanner.app */,
+				ED6A3919B97ACAE3DAC928B7 /* BankedResetPlannerTests.xctest */,
+				7FA7488B3746C1D9B260621B /* BankedResetPlannerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2CC81B85FC43587EA8F281B2 /* BankedResetPlannerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAD3CA132794D9EEA33C2A28 /* Build configuration list for PBXNativeTarget "BankedResetPlannerTests" */;
+			buildPhases = (
+				ECE0171BA546F722569DE546 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C8A331538024A1372BC7ABA5 /* PBXTargetDependency */,
+			);
+			name = BankedResetPlannerTests;
+			packageProductDependencies = (
+			);
+			productName = BankedResetPlannerTests;
+			productReference = ED6A3919B97ACAE3DAC928B7 /* BankedResetPlannerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		7A61BA2408E196A5C1774914 /* BankedResetPlanner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DB8E0F132822E848A665C974 /* Build configuration list for PBXNativeTarget "BankedResetPlanner" */;
+			buildPhases = (
+				D81558F96F05E24842939607 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BankedResetPlanner;
+			packageProductDependencies = (
+			);
+			productName = BankedResetPlanner;
+			productReference = 24A4E6DE7DCF25F962E40E2D /* BankedResetPlanner.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D9D0F8BF0C772D9EDC27D0A5 /* BankedResetPlannerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7F2CCC435DE44A3CFF6B0E21 /* Build configuration list for PBXNativeTarget "BankedResetPlannerUITests" */;
+			buildPhases = (
+				46830F023165D51C3196889E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				47E8D72F7D5DFBCE3F7A926E /* PBXTargetDependency */,
+			);
+			name = BankedResetPlannerUITests;
+			packageProductDependencies = (
+			);
+			productName = BankedResetPlannerUITests;
+			productReference = 7FA7488B3746C1D9B260621B /* BankedResetPlannerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		370DCFE220914E3EAA42ECFC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					D9D0F8BF0C772D9EDC27D0A5 = {
+						TestTargetID = 7A61BA2408E196A5C1774914;
+					};
+				};
+			};
+			buildConfigurationList = EE13C107A4D16A162B2798DC /* Build configuration list for PBXProject "BankedResetPlanner" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 18BE85A83482CD36C164ABE5;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E6D7BF0B3E417D65B2416D6A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7A61BA2408E196A5C1774914 /* BankedResetPlanner */,
+				2CC81B85FC43587EA8F281B2 /* BankedResetPlannerTests */,
+				D9D0F8BF0C772D9EDC27D0A5 /* BankedResetPlannerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		46830F023165D51C3196889E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				140715FE246326D816293D01 /* AppLaunchUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D81558F96F05E24842939607 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0CBDE8BE0B41921FA3DD02CA /* BankedResetPlannerApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ECE0171BA546F722569DE546 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6549DF1A2934792183E42D31 /* AppSmokeTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		47E8D72F7D5DFBCE3F7A926E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7A61BA2408E196A5C1774914 /* BankedResetPlanner */;
+			targetProxy = 1946EEAB532C7D638BAD1E79 /* PBXContainerItemProxy */;
+		};
+		C8A331538024A1372BC7ABA5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7A61BA2408E196A5C1774914 /* BankedResetPlanner */;
+			targetProxy = 94B860AFF09F64FE8536526A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2EE83D6B858F413A1434111D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = se.davidhermansson.BankedResetPlanner;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		3F8663861E3120C33DF54057 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		5D331C7233DC4B1910EC5B7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = se.davidhermansson.BankedResetPlannerUITests;
+				SDKROOT = macosx;
+				TEST_TARGET_NAME = BankedResetPlanner;
+			};
+			name = Release;
+		};
+		802620C43609471B3F65D95D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = se.davidhermansson.BankedResetPlanner;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		96A1E86B0CC9C3F04A6AE520 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = se.davidhermansson.BankedResetPlannerTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BankedResetPlanner.app/Contents/MacOS/BankedResetPlanner";
+			};
+			name = Release;
+		};
+		A5BF7A3C6A59DA02D32A88C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = se.davidhermansson.BankedResetPlannerTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BankedResetPlanner.app/Contents/MacOS/BankedResetPlanner";
+			};
+			name = Debug;
+		};
+		B78BBFD9CA1220BB583A788B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		E53FEF1D11B699A22452F3DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = se.davidhermansson.BankedResetPlannerUITests;
+				SDKROOT = macosx;
+				TEST_TARGET_NAME = BankedResetPlanner;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7F2CCC435DE44A3CFF6B0E21 /* Build configuration list for PBXNativeTarget "BankedResetPlannerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E53FEF1D11B699A22452F3DB /* Debug */,
+				5D331C7233DC4B1910EC5B7C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AAD3CA132794D9EEA33C2A28 /* Build configuration list for PBXNativeTarget "BankedResetPlannerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A5BF7A3C6A59DA02D32A88C0 /* Debug */,
+				96A1E86B0CC9C3F04A6AE520 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DB8E0F132822E848A665C974 /* Build configuration list for PBXNativeTarget "BankedResetPlanner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				802620C43609471B3F65D95D /* Debug */,
+				2EE83D6B858F413A1434111D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EE13C107A4D16A162B2798DC /* Build configuration list for PBXProject "BankedResetPlanner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3F8663861E3120C33DF54057 /* Debug */,
+				B78BBFD9CA1220BB583A788B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 370DCFE220914E3EAA42ECFC /* Project object */;
+}

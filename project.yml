@@ -1,0 +1,42 @@
+name: BankedResetPlanner
+options:
+  bundleIdPrefix: se.davidhermansson
+  deploymentTarget:
+    macOS: "14.0"
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    GENERATE_INFOPLIST_FILE: YES
+targets:
+  BankedResetPlanner:
+    type: application
+    platform: macOS
+    sources: [BankedResetPlanner]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: se.davidhermansson.BankedResetPlanner
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_LSUIElement: YES
+        ENABLE_APP_SANDBOX: NO
+  BankedResetPlannerTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: [BankedResetPlannerTests]
+    dependencies:
+      - target: BankedResetPlanner
+  BankedResetPlannerUITests:
+    type: bundle.ui-testing
+    platform: macOS
+    sources: [BankedResetPlannerUITests]
+    dependencies:
+      - target: BankedResetPlanner
+schemes:
+  BankedResetPlanner:
+    build:
+      targets:
+        BankedResetPlanner: all
+    test:
+      targets:
+        - BankedResetPlannerTests
+        - BankedResetPlannerUITests
