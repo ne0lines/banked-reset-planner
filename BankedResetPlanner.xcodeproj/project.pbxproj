@@ -8,7 +8,9 @@
 
 /* Begin PBXBuildFile section */
 		0CBDE8BE0B41921FA3DD02CA /* BankedResetPlannerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C2D5D87D55932AD25ABD28B /* BankedResetPlannerApp.swift */; };
+		11B4A7608CCF0E9222107FBB /* PlannerStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D635588EB1BA62F5D6EA8E6C /* PlannerStoreTests.swift */; };
 		140715FE246326D816293D01 /* AppLaunchUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8ED36ABE4C0E8FD1A2B09F8 /* AppLaunchUITests.swift */; };
+		2DF03CE0B9586FF85C359AFC /* PlannerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F2341B41F0C41F5688EFEC2 /* PlannerStore.swift */; };
 		2ECACA1D6D941255A49C836D /* CodexBarDTOs.swift in Sources */ = {isa = PBXBuildFile; fileRef = D90EBB260507AEC46A3B0D5C /* CodexBarDTOs.swift */; };
 		4C835BC0989EB94A6052FB2A /* CodexBarDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12116D2B091454606CAC4315 /* CodexBarDataSource.swift */; };
 		4F30AAD1C40A3B41FEDC309E /* UsageHistoryAnalyzerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BFB7660DFD9A6C5DDD99CD0 /* UsageHistoryAnalyzerTests.swift */; };
@@ -41,6 +43,7 @@
 /* Begin PBXFileReference section */
 		0A2769FF6E8058807637C57C /* AppSmokeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSmokeTests.swift; sourceTree = "<group>"; };
 		0CE0B850CC3C6E0A6BF6DF54 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		0F2341B41F0C41F5688EFEC2 /* PlannerStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannerStore.swift; sourceTree = "<group>"; };
 		12116D2B091454606CAC4315 /* CodexBarDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodexBarDataSource.swift; sourceTree = "<group>"; };
 		178F6CAECE91D89F4A386A15 /* DomainModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainModelsTests.swift; sourceTree = "<group>"; };
 		24A4E6DE7DCF25F962E40E2D /* BankedResetPlanner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BankedResetPlanner.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -52,6 +55,7 @@
 		7FA7488B3746C1D9B260621B /* BankedResetPlannerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BankedResetPlannerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		90B98FAAE2603CE4941320B7 /* PlanningEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanningEngine.swift; sourceTree = "<group>"; };
 		C8ED36ABE4C0E8FD1A2B09F8 /* AppLaunchUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLaunchUITests.swift; sourceTree = "<group>"; };
+		D635588EB1BA62F5D6EA8E6C /* PlannerStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannerStoreTests.swift; sourceTree = "<group>"; };
 		D90EBB260507AEC46A3B0D5C /* CodexBarDTOs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodexBarDTOs.swift; sourceTree = "<group>"; };
 		ED6A3919B97ACAE3DAC928B7 /* BankedResetPlannerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BankedResetPlannerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -91,6 +95,7 @@
 			children = (
 				12116D2B091454606CAC4315 /* CodexBarDataSource.swift */,
 				D90EBB260507AEC46A3B0D5C /* CodexBarDTOs.swift */,
+				0F2341B41F0C41F5688EFEC2 /* PlannerStore.swift */,
 			);
 			path = Data;
 			sourceTree = "<group>";
@@ -101,6 +106,7 @@
 				0A2769FF6E8058807637C57C /* AppSmokeTests.swift */,
 				5D6DF96535D1B5B8AFE6C415 /* CodexBarDataSourceTests.swift */,
 				178F6CAECE91D89F4A386A15 /* DomainModelsTests.swift */,
+				D635588EB1BA62F5D6EA8E6C /* PlannerStoreTests.swift */,
 				64929244BC1AEBA4F211E9C8 /* PlanningEngineTests.swift */,
 				4BFB7660DFD9A6C5DDD99CD0 /* UsageHistoryAnalyzerTests.swift */,
 			);
@@ -250,6 +256,7 @@
 				2ECACA1D6D941255A49C836D /* CodexBarDTOs.swift in Sources */,
 				4C835BC0989EB94A6052FB2A /* CodexBarDataSource.swift in Sources */,
 				ECE02AD4F2BDACACDF2ADAFA /* Models.swift in Sources */,
+				2DF03CE0B9586FF85C359AFC /* PlannerStore.swift in Sources */,
 				AC24248C9669AADBFC325207 /* PlanningEngine.swift in Sources */,
 				836DDB8D1C8CFD0181991D3C /* UsageHistoryAnalyzer.swift in Sources */,
 			);
@@ -262,6 +269,7 @@
 				6549DF1A2934792183E42D31 /* AppSmokeTests.swift in Sources */,
 				F53626A7D879450D3B4571CA /* CodexBarDataSourceTests.swift in Sources */,
 				D5AC67815C47EBDA096B2E17 /* DomainModelsTests.swift in Sources */,
+				11B4A7608CCF0E9222107FBB /* PlannerStoreTests.swift in Sources */,
 				987DC33F8FA0A2C2763CA1BC /* PlanningEngineTests.swift in Sources */,
 				4F30AAD1C40A3B41FEDC309E /* UsageHistoryAnalyzerTests.swift in Sources */,
 			);
